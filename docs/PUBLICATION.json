@@ -1,0 +1,14 @@
+{
+  "repository": "OlegLTT/LiIon-Protection-3V",
+  "edition": "KiCad only",
+  "hardware_revision": "Rev. 1.0",
+  "status": "Experimental",
+  "hardware_tested": false,
+  "licence_approved": false,
+  "proposed_licence": "CERN-OHL-P-2.0",
+  "public_visibility_approved_by_owner": true,
+  "publication_requested_by_owner": true,
+  "source_board_sha256": "f52e44a1f959b8e7291c824b981a41349500968fa2c373c14808695257541764",
+  "created_utc": "2027-01-01T07:32:22.909684+00:00",
+  "formal_release_created": false
+}

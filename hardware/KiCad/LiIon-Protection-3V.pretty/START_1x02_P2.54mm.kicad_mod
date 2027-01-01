@@ -1,0 +1,23 @@
+(footprint "START_1x02_P2.54mm"
+	(version 20241229)
+	(generator pcbnew)
+	(layer "F.Cu")
+	(attr through_hole)
+	(pad "1" thru_hole circle
+		(at 0.0 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "F.Mask" "B.Mask"))
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "F.Mask" "B.Mask"))
+	(fp_rect
+		(start -1.15 -1.15)
+		(end 3.69 1.15)
+		(stroke
+			(width .05)
+			(type default))
+		(fill none)
+		(layer "F.CrtYd")))

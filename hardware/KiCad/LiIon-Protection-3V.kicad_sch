@@ -1,0 +1,3968 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d54ef395-a6ab-47dc-b191-088a0745e48d")
+	(lib_symbols
+		(symbol "LiIon-Protection-3V:220kΩ"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" "LiIon-Prot-easyedapro:R0805"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer Part" "PTFR0805B220KN9"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer" "RESI(开步睿思)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier Part" "C351594"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "220kΩ_1_0"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)))))
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254))))))
+			(embedded_fonts no))
+		(symbol "LiIon-Protection-3V:2N7002K_C54785546"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" "LiIon-Prot-easyedapro:SOT-23-3_L3.0-W1.7-P0.95-LS2.9-BR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/2N7002K/58220589.html"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer Part" "2N7002K"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer" "ORIENTAL SEMI(东微)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier Part" "C54785546"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "LCSC Part Name" "N沟道 60V 300mA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "2N7002K_C54785546_1_0"
+				(polyline
+					(pts
+						(xy -6.096 -2.032)
+						(xy -5.588 -1.778)
+						(xy -4.572 -1.778)
+						(xy -4.064 -1.524))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -5.08 0)
+						(xy -3.048 0))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -5.08 0)
+						(xy -5.08 -3.556)
+						(xy 0 -3.556))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -5.08 -1.778)
+						(xy -5.842 -3.048)
+						(xy -4.318 -3.048)
+						(xy -5.08 -1.778))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -5.08 -1.778)
+						(xy -4.318 -0.508)
+						(xy -5.842 -0.508)
+						(xy -5.08 -1.778))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -3.048 2.286)
+						(xy -3.048 -2.286))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 2.286)
+						(xy -2.54 1.27))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 1.778)
+						(xy 0 1.778)
+						(xy 0 2.54)
+						(xy 2.54 2.54)
+						(xy 2.54 0.508))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy -1.016 0.508)
+						(xy -1.016 -0.508)
+						(xy -2.54 0))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy 0 0)
+						(xy 0 -2.54)
+						(xy 2.54 -2.54)
+						(xy 2.54 -0.762))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 -0.508)
+						(xy -2.54 0.508))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 -2.286)
+						(xy -2.54 -1.27))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 -1.778)
+						(xy -2.54 -1.778))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 2.54 0.508)
+						(xy 1.778 -0.762)
+						(xy 3.302 -0.762)
+						(xy 2.54 0.508))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 3.556 0.508)
+						(xy 3.048 0.508)
+						(xy 2.032 0.508)
+						(xy 1.524 0.508))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)))))
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)))))
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "3"
+						(effects
+							(font
+								(size 0.0254 0.0254))))))
+			(embedded_fonts no))
+		(symbol "LiIon-Protection-3V:AO3401A_C49396278"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" "LiIon-Prot-easyedapro:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/AO3401A/51917118.html"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer Part" "AO3401A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer" "YONGYUTAI(永裕泰)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier Part" "C49396278"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "LCSC Part Name" "P沟道,-30V,-4A,55mΩ@-10V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "AO3401A_C49396278_1_0"
+				(polyline
+					(pts
+						(xy -5.08 0)
+						(xy -3.048 0))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -3.048 2.286)
+						(xy -3.048 -2.286))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 2.286)
+						(xy -2.54 1.27))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 1.778)
+						(xy 0 1.778)
+						(xy 0 2.54)
+						(xy 2.54 2.54)
+						(xy 2.54 0.508))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy 0 0)
+						(xy 0 -2.54)
+						(xy 2.54 -2.54)
+						(xy 2.54 0))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 -0.508)
+						(xy -2.54 0.508))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -2.54 -2.286)
+						(xy -2.54 -1.27))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy -1.524 0.508)
+						(xy -1.524 -0.508)
+						(xy 0 0))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0 -1.778)
+						(xy -2.54 -1.778))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 1.524 -0.508)
+						(xy 2.032 -0.508)
+						(xy 3.048 -0.508)
+						(xy 3.556 -0.508))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 2.54 -0.508)
+						(xy 3.302 0.762)
+						(xy 1.778 0.762)
+						(xy 2.54 -0.508))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)))))
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)))))
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "3"
+						(effects
+							(font
+								(size 0.0254 0.0254))))))
+			(embedded_fonts no))
+		(symbol "LiIon-Protection-3V:CL21A226MQQNNNE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "22uF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" "LiIon-Prot-easyedapro:C0805"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/CL21A226MQQNNNE/6133.html"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer Part" "CL21A226MQQNNNE"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer" "SAMSUNG(三星)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier Part" "C5674"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "LCSC Part Name" "22uF ±20% 6.3V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "CL21A226MQQNNNE_1_0"
+				(polyline
+					(pts
+						(xy -0.508 0)
+						(xy -2.54 0))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy -0.508 -2.032)
+						(xy -0.508 2.032))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.508 2.032)
+						(xy 0.508 -2.032))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 0.508 0))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)))))
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254))))))
+			(embedded_fonts no))
+		(symbol "LiIon-Protection-3V:HX 3X4X2-2P-1.6N TACTILE SWITCH"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" "LiIon-Prot-easyedapro:KEY-SMD_L4.0-W3.0-LS4.9-1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/HX%25203x4x2-2P-1.6N%2520TACTILE%2520SWITCH/51650185.html"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer Part" "HX 3x4x2-2P-1.6N TACTILE SWITCH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer" "hanxia(韩下)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier Part" "C49234124"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "LCSC Part Name" "4*3*2mm 立贴 轻触开关"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "HX 3X4X2-2P-1.6N TACTILE SWITCH_1_0"
+				(polyline
+					(pts
+						(xy 2.032 1.524)
+						(xy -2.032 0.508))
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "LiIon-Protection-3V:TPS3840PL30DBVR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" "LiIon-Prot-easyedapro:SOT-23-5_L2.9-W1.6-P0.95-LS2.8-BR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Datasheet" "https://www.ti.com/cn/lit/ds/symlink/tps3840.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer Part" "TPS3840PL30DBVR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Manufacturer" "TI(德州仪器)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier Part" "C2066767"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "LCSC Part Name" "毫微功耗高输入电压监控器"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "TPS3840PL30DBVR_1_0"
+				(rectangle
+					(start -12.7 5.08)
+					(end 10.16 -5.08)
+					(stroke
+						(width 0.254)
+						(type solid))
+					(fill
+						(type none)))
+				(pin output line
+					(at -15.24 2.54 0)
+					(length 2.54)
+					(name "RESET#"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin power_in line
+					(at -15.24 0 0)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin power_in line
+					(at -15.24 -2.54 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin input line
+					(at 12.7 -2.54 180)
+					(length 2.54)
+					(name "MR"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 12.7 2.54 180)
+					(length 2.54)
+					(name "CT"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "LiIon-Protection-3V:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background)))
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "LiIon-Protection-3V:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type background)))
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default))
+					(fill
+						(type none)))
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
+		(symbol "LiIon-Protection-3V:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes))
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(embedded_fonts no)))
+	(junction
+		(at 60.96 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0e3fa519-7186-49f0-ad81-ef4f9d5e7035"))
+	(junction
+		(at 101.6 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21b4b302-9393-4bb0-b9ba-d80d20922d7d"))
+	(junction
+		(at 68.58 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3f230a07-2825-4b9d-8191-6a99d3ec53f8"))
+	(junction
+		(at 78.74 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51d13927-2aba-4a51-8409-2e295dc33f67"))
+	(junction
+		(at 90.17 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ff70bfb-ddee-44ca-bdbb-7da38f226a7f"))
+	(junction
+		(at 96.52 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "64b70e9e-65b3-4a88-94aa-3ba4575ed805"))
+	(junction
+		(at 113.03 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "669a3b86-45a2-45bd-b265-38c6698d5ed9"))
+	(junction
+		(at 113.03 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74d63981-7e0a-430c-843c-f743a255b42f"))
+	(junction
+		(at 90.17 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e4737e7-69a5-4259-8a65-426aa0d1a87f"))
+	(junction
+		(at 152.4 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99176782-db94-429a-9e8c-4105d4457154"))
+	(junction
+		(at 179.07 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9973db6a-46b7-43c5-9f25-cc0860042cb5"))
+	(junction
+		(at 101.6 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "acd74c8f-b774-4049-820e-2adcd0611414"))
+	(junction
+		(at 118.11 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aed98423-c31f-437b-b686-1631f6943751"))
+	(junction
+		(at 113.03 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b3f85441-66f3-4597-93b9-0aa0d1e99080"))
+	(junction
+		(at 78.74 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c0064120-8f5b-4999-8a85-09359009c5a7"))
+	(junction
+		(at 149.86 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d9ead37b-8d8d-4100-a86a-97a509a1404f"))
+	(junction
+		(at 179.07 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e1652513-8dde-4002-9928-e7b0e7aa5408"))
+	(junction
+		(at 139.7 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9a1ab9e-e871-4242-ba09-0e07b19f83f4"))
+	(junction
+		(at 68.58 27.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd44afa6-7e91-48b6-8fd7-feef835e8723"))
+	(no_connect
+		(at 147.32 63.5)
+		(uuid "e6a73e45-2d18-4bd0-aa45-3169e8b18271"))
+	(wire
+		(pts
+			(xy 78.74 27.94)
+			(xy 78.74 38.1))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "07b29b4f-8b7e-4b99-b92f-6480f52dd9d3"))
+	(wire
+		(pts
+			(xy 50.8 15.24)
+			(xy 50.8 22.86))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0a071f91-8a86-49ba-90ea-1a347821aaf6"))
+	(wire
+		(pts
+			(xy 78.74 81.28)
+			(xy 60.96 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0f352320-6dc1-48d8-9bc7-64a638dd213a"))
+	(wire
+		(pts
+			(xy 113.03 81.28)
+			(xy 113.03 77.47))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0ffba1f9-0437-44ca-8586-a77a0619ffce"))
+	(wire
+		(pts
+			(xy 78.74 21.59)
+			(xy 78.74 27.94))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1192a2c4-c2dc-4941-b44b-e4de9f420d85"))
+	(wire
+		(pts
+			(xy 78.74 48.26)
+			(xy 78.74 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "194de801-4c4a-4033-9531-67aa3a7efecd"))
+	(wire
+		(pts
+			(xy 113.03 58.42)
+			(xy 113.03 67.31))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1e4ff067-357c-4ca9-926c-7744237c31c5"))
+	(wire
+		(pts
+			(xy 113.03 43.18)
+			(xy 149.86 43.18))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2bfb1b9e-51d2-404c-8e8f-d7681286c279"))
+	(wire
+		(pts
+			(xy 152.4 58.42)
+			(xy 147.32 58.42))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2d7efef0-6114-4000-ab13-c945912c3aa5"))
+	(wire
+		(pts
+			(xy 90.17 60.96)
+			(xy 90.17 15.24))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "31351b03-d669-41cf-b98a-8259427053b3"))
+	(wire
+		(pts
+			(xy 119.38 58.42)
+			(xy 113.03 58.42))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "316124d0-ad18-4c0e-a40a-96288930ba2d"))
+	(wire
+		(pts
+			(xy 149.86 43.18)
+			(xy 149.86 20.32))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "32c62ffe-ccd9-4059-87ce-91a89e936ef3"))
+	(wire
+		(pts
+			(xy 113.03 43.18)
+			(xy 113.03 58.42))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "37d8120d-b109-4aac-aabf-2a3869f490ba"))
+	(wire
+		(pts
+			(xy 68.58 27.94)
+			(xy 60.96 27.94))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "38af9fe8-8455-48fd-9127-18267f0ac325"))
+	(wire
+		(pts
+			(xy 96.52 91.44)
+			(xy 68.58 91.44))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3be33868-0976-4c6e-8fbc-707aa07263b8"))
+	(wire
+		(pts
+			(xy 78.74 81.28)
+			(xy 90.17 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3f036aec-9778-4b4e-89b3-3bab6030adc1"))
+	(wire
+		(pts
+			(xy 90.17 66.04)
+			(xy 90.17 60.96))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "3f60801c-6fa1-4843-aae2-18f22704a26e"))
+	(wire
+		(pts
+			(xy 68.58 91.44)
+			(xy 68.58 76.2))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "40a7ed6b-5831-424f-80ab-f265d46f80fc"))
+	(wire
+		(pts
+			(xy 179.07 77.47)
+			(xy 179.07 91.44))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "43e4d231-412a-4a45-8a90-116f69728c2e"))
+	(wire
+		(pts
+			(xy 179.07 26.67)
+			(xy 182.88 26.67))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4bc6e6cb-6e5d-4d50-8507-b7560a87f12b"))
+	(wire
+		(pts
+			(xy 129.54 27.94)
+			(xy 129.54 20.32))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4e83784f-ead7-4494-b646-37b3391e87b8"))
+	(wire
+		(pts
+			(xy 120.65 20.32)
+			(xy 120.65 21.59))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "57ef8b43-ba39-4302-a400-19aa6ff82a50"))
+	(wire
+		(pts
+			(xy 90.17 76.2)
+			(xy 90.17 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5929c1af-57be-4b9c-9518-f2f6b3c8cc35"))
+	(wire
+		(pts
+			(xy 90.17 81.28)
+			(xy 101.6 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5cc90575-3e3d-490a-82fb-42b3c8cc637f"))
+	(wire
+		(pts
+			(xy 50.8 91.44)
+			(xy 68.58 91.44))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "5f1baf43-9888-4859-9bbf-986abd8f9515"))
+	(wire
+		(pts
+			(xy 152.4 67.31)
+			(xy 152.4 58.42))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6386d3f7-42c3-417e-9820-5f79721ce050"))
+	(wire
+		(pts
+			(xy 101.6 77.47)
+			(xy 101.6 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "64dc6e42-abfc-4c3d-ac86-5e05bd55e169"))
+	(wire
+		(pts
+			(xy 86.36 43.18)
+			(xy 113.03 43.18))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "66bc4b9b-f2d8-4646-89c0-3199d26d734f"))
+	(wire
+		(pts
+			(xy 60.96 27.94)
+			(xy 58.42 27.94))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "68b896ee-1fb2-47bb-8c73-0f64fc048d94"))
+	(wire
+		(pts
+			(xy 168.91 81.28)
+			(xy 152.4 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6e09cf71-1769-4e1d-b39f-f8e557a11d90"))
+	(wire
+		(pts
+			(xy 168.91 38.1)
+			(xy 168.91 26.67))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "6feec532-c39c-42a4-8e3e-9bb874eff981"))
+	(wire
+		(pts
+			(xy 60.96 27.94)
+			(xy 60.96 53.34))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "7a386c20-407d-43ef-91bc-62a396a70a49"))
+	(wire
+		(pts
+			(xy 168.91 26.67)
+			(xy 179.07 26.67))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "7ebd7868-8c1f-413b-bbc9-a47693b427d1"))
+	(wire
+		(pts
+			(xy 190.5 91.44)
+			(xy 190.5 31.75))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "822ab150-329f-473b-bc48-e82489a1ab9b"))
+	(wire
+		(pts
+			(xy 120.65 21.59)
+			(xy 78.74 21.59))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "86540f67-4f70-47b9-90a5-28cc57b25999"))
+	(wire
+		(pts
+			(xy 101.6 60.96)
+			(xy 101.6 67.31))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "8f705553-007e-461c-a23f-7baf8f3bfb20"))
+	(wire
+		(pts
+			(xy 152.4 81.28)
+			(xy 152.4 77.47))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "984934fa-a866-4ff4-a295-248d7001f2c2"))
+	(wire
+		(pts
+			(xy 179.07 26.67)
+			(xy 179.07 67.31))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "99a9c842-06da-4337-9c6b-ab8b4846e141"))
+	(wire
+		(pts
+			(xy 78.74 27.94)
+			(xy 68.58 27.94))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "9f4e4e61-5ae0-4ac7-8967-8c9779a7dfe0"))
+	(wire
+		(pts
+			(xy 118.11 81.28)
+			(xy 118.11 63.5))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "a0b6d191-295c-4e44-9a75-e8d45e5e65e2"))
+	(wire
+		(pts
+			(xy 90.17 15.24)
+			(xy 50.8 15.24))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b5b81cea-1fbd-44bc-82e9-48582fbbe3da"))
+	(wire
+		(pts
+			(xy 101.6 81.28)
+			(xy 113.03 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b7bc22b8-098a-462b-9907-ae05165a0577"))
+	(wire
+		(pts
+			(xy 90.17 60.96)
+			(xy 101.6 60.96))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b7fffa9a-706b-4856-a05a-569cd22d6ab3"))
+	(wire
+		(pts
+			(xy 119.38 60.96)
+			(xy 101.6 60.96))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "b9e89503-b779-4f25-8600-203b106749a8"))
+	(wire
+		(pts
+			(xy 179.07 91.44)
+			(xy 190.5 91.44))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c08e419b-5b9b-4ebf-99d6-3879047095a3"))
+	(wire
+		(pts
+			(xy 96.52 27.94)
+			(xy 129.54 27.94))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "c0b46fdb-8dd5-4495-92d4-3fb13e4074c6"))
+	(wire
+		(pts
+			(xy 139.7 81.28)
+			(xy 139.7 20.32))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "caa2e4ca-e5e0-41c4-a99d-c4529b37d073"))
+	(wire
+		(pts
+			(xy 50.8 33.02)
+			(xy 50.8 91.44))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "cb866f76-0aa9-4b9a-8a39-bf452b7f491a"))
+	(wire
+		(pts
+			(xy 190.5 20.32)
+			(xy 190.5 21.59))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "cbd776f9-cc02-43b2-aaa3-8fee5791aa1f"))
+	(wire
+		(pts
+			(xy 179.07 91.44)
+			(xy 96.52 91.44))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d033b3f5-6a8e-4d07-bb5b-04a033641c83"))
+	(wire
+		(pts
+			(xy 168.91 48.26)
+			(xy 168.91 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d4a49188-9129-4e65-9c12-d72081cf3cf5"))
+	(wire
+		(pts
+			(xy 118.11 63.5)
+			(xy 119.38 63.5))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d6960e9e-a80b-45e5-a753-1d229fbe5c62"))
+	(wire
+		(pts
+			(xy 161.29 43.18)
+			(xy 149.86 43.18))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d895031d-962d-4160-b43a-52ca97f96525"))
+	(wire
+		(pts
+			(xy 96.52 91.44)
+			(xy 96.52 27.94))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "d98501ce-ee2e-46d3-936d-bc26757aaa26"))
+	(wire
+		(pts
+			(xy 68.58 66.04)
+			(xy 68.58 27.94))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "e8cfb250-9b8d-4063-a43b-aff05b3a7fd2"))
+	(wire
+		(pts
+			(xy 60.96 81.28)
+			(xy 60.96 63.5))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "eb584534-c683-4b1e-886b-c8b561ff23d7"))
+	(wire
+		(pts
+			(xy 152.4 81.28)
+			(xy 139.7 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ed6659b1-3c7a-40c6-ab30-bba485405960"))
+	(wire
+		(pts
+			(xy 118.11 81.28)
+			(xy 139.7 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "f1c986f4-c8e6-40d7-8525-9d974e619efb"))
+	(wire
+		(pts
+			(xy 158.75 20.32)
+			(xy 190.5 20.32))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fbc4ef42-fc43-4d72-984d-3c6412f30387"))
+	(wire
+		(pts
+			(xy 113.03 81.28)
+			(xy 118.11 81.28))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fcdb248f-cab1-4676-a417-923bc6ea3cd2"))
+	(global_label "GND"
+		(shape input)
+		(at 139.7 20.32 90)
+		(effects
+			(font
+				(size 1.2446 1.2446))
+			(justify left))
+		(uuid "18b56dee-5cc4-4668-a95b-4e5e3ee3ced9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)))))
+	(global_label "VCC"
+		(shape input)
+		(at 129.54 20.32 90)
+		(effects
+			(font
+				(size 1.2446 1.2446))
+			(justify left))
+		(uuid "35bf64cd-8765-4698-8c2a-f6e359aa80ee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 129.54 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)))))
+	(global_label "BIN"
+		(shape input)
+		(at 120.65 20.32 90)
+		(effects
+			(font
+				(size 1.2446 1.2446))
+			(justify left))
+		(uuid "6f7e5310-ec0b-45f6-878c-87c59c7d135a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 120.65 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)))))
+	(global_label "VOUT"
+		(shape input)
+		(at 158.75 20.32 90)
+		(effects
+			(font
+				(size 1.2446 1.2446))
+			(justify left))
+		(uuid "ae60df5b-cbb5-4e35-9a0f-909cc926f9fb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 158.75 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)))))
+	(global_label "EN"
+		(shape input)
+		(at 149.86 20.32 90)
+		(effects
+			(font
+				(size 1.2446 1.2446))
+			(justify left))
+		(uuid "d484e211-b856-4448-a00f-e8628c168958")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 149.86 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:220kΩ")
+		(at 90.17 71.12 90)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "03c33d21-19cb-4ffd-8095-253c6e6e1ae2")
+		(property "Reference" "R3"
+			(at 91.694 72.009 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524))
+				(justify right top)))
+		(property "Value" "100K"
+			(at 91.694 74.2188 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524))
+				(justify right top)))
+		(property "Footprint" "LiIon-Protection-3V:R_0805_2012Metric"
+			(at 90.17 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 90.17 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Manufacturer Part" "PTFR0805B220KN9"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Manufacturer" "RESI(开步睿思)"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Supplier Part" "C351594"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Supplier" "LCSC"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "3D Model" "b83c7c5430874b8eb2319a65d9433429|0819f05c4eef4c71ace90d822a990e87"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Title" "R0805_L2.0-W1.3-H0.6"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Transform" "78.74,51.181,0,0,0,0,0,0,0"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Add into BOM" "yes"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Convert to PCB" "yes"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "JLCPCB Part Class" "Extended Part"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Origin 3D Model Title" "R0805_L2.0-W1.3-H0.6"
+			(at 90.17 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(pin "2"
+			(uuid "17495249-0508-4a14-8baa-e850460f140e"))
+		(pin "1"
+			(uuid "196147d5-6bf1-476d-acc1-49e7afedb2b9"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "R3")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:HX 3X4X2-2P-1.6N TACTILE SWITCH")
+		(at 60.96 58.42 90)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06f43687-69b1-4937-b5be-44c7d77a0463")
+		(property "Reference" "SW1"
+			(at 62.23 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Value" "HX 3x4x2-2P-1.6N TACTILE SWITCH"
+			(at 67.31 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Footprint" "LiIon-Protection-3V:START_4x3_native"
+			(at 60.96 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/HX%25203x4x2-2P-1.6N%2520TACTILE%2520SWITCH/51650185.html"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Description" "Circuit:SPST Actuator Style:Round Button Operating Force:1.6N Mounting Type:Surface Mount,Vertical Length:4mm Width:3mm Switch Height:2mm with Bracket:Without Bracket Contact Current:50mA Voltage Rating:12V Actuator/Cap Color:Black With Lamp:No IP Rating:"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Manufacturer Part" "HX 3x4x2-2P-1.6N TACTILE SWITCH"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Manufacturer" "hanxia(韩下)"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Supplier Part" "C49234124"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Supplier" "LCSC"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "LCSC Part Name" "4*3*2mm 立贴 轻触开关"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model" "167cb812923f4f7cbb49e982a3bb3b9d|0819f05c4eef4c71ace90d822a990e87"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Title" "KEY-SMD_L4.0-W3.0-LS4.9-1"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Transform" "188.976,114.173,0,0,0,0,0,0,0"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Actuator Style" "Round Button"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Actuator/Cap Color" "Black"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Circuit" "SPST"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Contact Current" "50mA"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "IP Rating" "-"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "JLCPCB Part Class" "Extended Part"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Length" "4mm"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Life" "100,000 Cycles"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Mounting Type" "Surface Mount,Vertical"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Operating Force" "1.6N"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Operating Temperature" "-"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Supplier Footprint" "SMD,4x3mm"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Switch Height" "2mm"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Termination Style" "SMD(SMT) Tab"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Voltage Rating" "12V"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Width" "3mm"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "With Lamp" "No"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "with Bracket" "Without Bracket"
+			(at 60.96 58.42 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(pin "1"
+			(uuid "74531ad7-2aae-4787-b9d6-e1ec8e44d84e"))
+		(pin "2"
+			(uuid "01b5390f-686f-4f68-96ba-af4269f3e9a4"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "SW1")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:220kΩ")
+		(at 179.07 72.39 90)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "29b6c0d2-9341-42f4-8b03-15ca20b4a3f6")
+		(property "Reference" "R1"
+			(at 180.594 73.279 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524))
+				(justify right top)))
+		(property "Value" "220K"
+			(at 180.594 75.4888 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524))
+				(justify right top)))
+		(property "Footprint" "LiIon-Protection-3V:R_0805_2012Metric"
+			(at 179.07 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 179.07 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Manufacturer Part" "PTFR0805B220KN9"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Manufacturer" "RESI(开步睿思)"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Supplier Part" "C351594"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Supplier" "LCSC"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "3D Model" "b83c7c5430874b8eb2319a65d9433429|0819f05c4eef4c71ace90d822a990e87"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Title" "R0805_L2.0-W1.3-H0.6"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Transform" "78.74,51.181,0,0,0,0,0,0,0"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Add into BOM" "yes"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Convert to PCB" "yes"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "JLCPCB Part Class" "Extended Part"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Origin 3D Model Title" "R0805_L2.0-W1.3-H0.6"
+			(at 179.07 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(pin "1"
+			(uuid "1a105da5-054e-41b5-a0db-612641ffec36"))
+		(pin "2"
+			(uuid "338aff6a-6b05-4902-aae0-413a45f3e828"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "R1")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:AO3401A_C49396278")
+		(at 50.8 27.94 0)
+		(mirror y)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a346866-f148-486a-b3c3-5b8250be1d51")
+		(property "Reference" "Q1"
+			(at 44.45 24.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right bottom)))
+		(property "Value" "AO3401A"
+			(at 39.37 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right bottom)))
+		(property "Footprint" "LiIon-Protection-3V:SOT-23"
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/AO3401A/51917118.html"
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer Part" "AO3401A"
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer" "YONGYUTAI(永裕泰)"
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier Part" "C49396278"
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier" "LCSC"
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "LCSC Part Name" "P沟道,-30V,-4A,55mΩ@-10V"
+			(at 50.8 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(pin "2"
+			(uuid "e82d1b07-2dba-438b-9e50-41289f419ff1"))
+		(pin "3"
+			(uuid "21ba66a1-3d73-4f82-97af-6d033ce16da3"))
+		(pin "1"
+			(uuid "b2cc4226-e8fd-4a92-9b46-e396523e8af2"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "Q1")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:2N7002K_C54785546")
+		(at 168.91 43.18 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6d55e92f-dae2-4d99-84b6-901dc0fc4120")
+		(property "Reference" "Q4"
+			(at 173.99 38.1 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify left bottom)))
+		(property "Value" "2N7002K"
+			(at 173.99 39.8272 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify left bottom)))
+		(property "Footprint" "LiIon-Protection-3V:SOT-23"
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/2N7002K/58220589.html"
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer Part" "2N7002K"
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer" "ORIENTAL SEMI(东微)"
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier Part" "C54785546"
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier" "LCSC"
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "LCSC Part Name" "N沟道 60V 300mA"
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(pin "3"
+			(uuid "f8de209c-ac57-42de-9b93-fa92b7d0428f"))
+		(pin "2"
+			(uuid "16e5f4e3-1f8f-4121-8376-08e7965936e4"))
+		(pin "1"
+			(uuid "73a3995b-b1cf-417d-9807-825ca9785c49"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "Q4")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:CL21A226MQQNNNE")
+		(at 152.4 72.39 90)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "70c881af-88ea-4a41-b5ba-79cd76a73830")
+		(property "Reference" "C1"
+			(at 156.21 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Value" "100nF"
+			(at 156.21 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Footprint" "LiIon-Protection-3V:C_0805_2012Metric"
+			(at 152.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL21A226MQQNNNE/6133.html"
+			(at 152.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 152.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer Part" "CL21A226MQQNNNE"
+			(at 152.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 152.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier Part" "C5674"
+			(at 152.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier" "LCSC"
+			(at 152.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "LCSC Part Name" "22uF ±20% 6.3V"
+			(at 152.4 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(pin "2"
+			(uuid "621d98aa-fa35-4fa5-807e-3d6b432d09d3"))
+		(pin "1"
+			(uuid "01503580-b7c3-403d-916d-d08f4a415671"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "C1")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:220kΩ")
+		(at 68.58 71.12 90)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7afba86b-06d5-42b3-bcc7-0b90f668de19")
+		(property "Reference" "R2"
+			(at 70.104 72.009 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524))
+				(justify right top)))
+		(property "Value" "220K"
+			(at 70.104 74.2188 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524))
+				(justify right top)))
+		(property "Footprint" "LiIon-Protection-3V:R_0805_2012Metric"
+			(at 68.58 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 68.58 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Manufacturer Part" "PTFR0805B220KN9"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Manufacturer" "RESI(开步睿思)"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Supplier Part" "C351594"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Supplier" "LCSC"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "3D Model" "b83c7c5430874b8eb2319a65d9433429|0819f05c4eef4c71ace90d822a990e87"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Title" "R0805_L2.0-W1.3-H0.6"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Transform" "78.74,51.181,0,0,0,0,0,0,0"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Add into BOM" "yes"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Convert to PCB" "yes"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "JLCPCB Part Class" "Extended Part"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Origin 3D Model Title" "R0805_L2.0-W1.3-H0.6"
+			(at 68.58 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(pin "1"
+			(uuid "87899bcb-a213-40b2-8749-3d9c7583fbb4"))
+		(pin "2"
+			(uuid "25a47045-311d-4e55-8def-cdd0c101175a"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "R2")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:TPS3840PL30DBVR")
+		(at 134.62 60.96 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c95f720-8b48-47c2-9bd2-54c94fc40b47")
+		(property "Reference" "U1"
+			(at 121.92 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify left bottom)))
+		(property "Value" "TPS3840PL30DBVR"
+			(at 121.92 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify left bottom)))
+		(property "Footprint" "LiIon-Protection-3V:SOT-23-5"
+			(at 134.62 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" "https://www.ti.com/cn/lit/ds/symlink/tps3840.pdf"
+			(at 134.62 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 134.62 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer Part" "TPS3840PL30DBVR"
+			(at 134.62 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer" "TI(德州仪器)"
+			(at 134.62 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier Part" "C2066767"
+			(at 134.62 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier" "LCSC"
+			(at 134.62 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "LCSC Part Name" "毫微功耗高输入电压监控器"
+			(at 134.62 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(pin "1"
+			(uuid "f2f5942b-1a9d-405d-9e93-1b781f94949f"))
+		(pin "4"
+			(uuid "4e1b62c1-9edd-49ad-8d99-8c8151a516be"))
+		(pin "5"
+			(uuid "aae26d55-521d-44e8-b068-494bb343ebcf"))
+		(pin "3"
+			(uuid "e386b7f2-da39-436c-9fc2-689a30440d39"))
+		(pin "2"
+			(uuid "3b12d605-afd5-4c90-b71a-59bfba699c04"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "U1")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:CL21A226MQQNNNE")
+		(at 101.6 72.39 90)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9e47a037-ec95-4bcd-ac28-d25f1709e375")
+		(property "Reference" "C2"
+			(at 105.41 72.39 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Value" "100nF"
+			(at 105.41 74.93 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Footprint" "LiIon-Protection-3V:C_0805_2012Metric"
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/CL21A226MQQNNNE/6133.html"
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer Part" "CL21A226MQQNNNE"
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer" "SAMSUNG(三星)"
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier Part" "C5674"
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier" "LCSC"
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "LCSC Part Name" "22uF ±20% 6.3V"
+			(at 101.6 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(pin "2"
+			(uuid "b8379f0b-9adf-42bb-80c7-3a092504ccb5"))
+		(pin "1"
+			(uuid "8019bcc1-79d8-4a14-992f-c32eb232c707"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "C2")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:220kΩ")
+		(at 113.03 72.39 90)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb72c84e-3720-4974-944a-df2ba2df127f")
+		(property "Reference" "R4"
+			(at 114.554 73.279 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524))
+				(justify right top)))
+		(property "Value" "1M"
+			(at 114.554 75.4888 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524))
+				(justify right top)))
+		(property "Footprint" "LiIon-Protection-3V:R_0805_2012Metric"
+			(at 113.03 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" ""
+			(at 113.03 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Manufacturer Part" "PTFR0805B220KN9"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Manufacturer" "RESI(开步睿思)"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Supplier Part" "C351594"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Supplier" "LCSC"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "3D Model" "b83c7c5430874b8eb2319a65d9433429|0819f05c4eef4c71ace90d822a990e87"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Title" "R0805_L2.0-W1.3-H0.6"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "3D Model Transform" "78.74,51.181,0,0,0,0,0,0,0"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(property "Add into BOM" "yes"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Convert to PCB" "yes"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "JLCPCB Part Class" "Extended Part"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right top)))
+		(property "Origin 3D Model Title" "R0805_L2.0-W1.3-H0.6"
+			(at 113.03 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify right top)))
+		(pin "2"
+			(uuid "b6be914a-14b9-4149-8161-31bbd17d0b75"))
+		(pin "1"
+			(uuid "43d3bf40-805b-4934-88e0-a1d4eb7d7c6a"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "R4")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:2N7002K_C54785546")
+		(at 78.74 43.18 0)
+		(mirror y)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dc4b98e4-7046-4064-8382-1194a2471184")
+		(property "Reference" "Q2"
+			(at 82.55 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right bottom)))
+		(property "Value" "2N7002K"
+			(at 80.01 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.0414 1.0414))
+				(justify right bottom)))
+		(property "Footprint" "LiIon-Protection-3V:SOT-23"
+			(at 78.74 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/2N7002K/58220589.html"
+			(at 78.74 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 78.74 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer Part" "2N7002K"
+			(at 78.74 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer" "ORIENTAL SEMI(东微)"
+			(at 78.74 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier Part" "C54785546"
+			(at 78.74 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier" "LCSC"
+			(at 78.74 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "LCSC Part Name" "N沟道 60V 300mA"
+			(at 78.74 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(pin "1"
+			(uuid "22eb715f-66af-4249-8abc-98ee6e63d486"))
+		(pin "2"
+			(uuid "a4e0dae4-b2ec-42bc-971d-c9a5522a4351"))
+		(pin "3"
+			(uuid "961d4658-5514-4033-8779-bb0770a37f8d"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "Q2")
+					(unit 1)))))
+	(symbol
+		(lib_id "LiIon-Protection-3V:AO3401A_C49396278")
+		(at 190.5 26.67 0)
+		(unit 1)
+		(body_style 0)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f0064326-c88e-41c7-a4d4-e30b0ca7c51e")
+		(property "Reference" "Q3"
+			(at 195.58 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify left bottom)))
+		(property "Value" "AO3401A"
+			(at 195.58 23.622 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2446 1.2446))
+				(justify left bottom)))
+		(property "Footprint" "LiIon-Protection-3V:SOT-23"
+			(at 190.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Datasheet" "https://item.szlcsc.com/datasheet/AO3401A/51917118.html"
+			(at 190.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Description" ""
+			(at 190.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer Part" "AO3401A"
+			(at 190.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Manufacturer" "YONGYUTAI(永裕泰)"
+			(at 190.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier Part" "C49396278"
+			(at 190.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Supplier" "LCSC"
+			(at 190.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "LCSC Part Name" "P沟道,-30V,-4A,55mΩ@-10V"
+			(at 190.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(pin "1"
+			(uuid "98db145b-a8dc-45bb-b429-ba7558adb203"))
+		(pin "2"
+			(uuid "42658ef4-89b5-4c6b-bad4-06bddefe5431"))
+		(pin "3"
+			(uuid "f5a38eb8-725e-461c-b21a-0d4ac6562492"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "Q3")
+					(unit 1)))))
+	(embedded_fonts no)
+	(paper "A4")
+	(title_block
+		(title "LiIon-Protection-3V — Experimental")
+		(rev "1.0")
+		(company "OlegLTT")
+		(comment 1 "1S Li-ion / Li-Po overdischarge disconnect; not a complete BMS")
+		(comment 2 "Migrated from the current open EasyEDA Pro design; untested hardware"))
+	(global_label "EN"
+		(shape input)
+		(at 233.67999999999998 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "0f8c4a7b-37dc-4f4e-be82-09bc8bf0d355"))
+	(global_label "VCC"
+		(shape input)
+		(at 233.67999999999998 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "1801a49a-e037-4623-96e4-5508e111c0bc"))
+	(global_label "GND"
+		(shape input)
+		(at 233.67999999999998 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "ca9a6dfd-6c6e-4345-9c3a-baadcf6ff5af"))
+	(global_label "GND"
+		(shape input)
+		(at 233.67999999999998 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "1212aae4-ed0d-4634-8a92-96b74075e700"))
+	(global_label "VOUT"
+		(shape input)
+		(at 233.67999999999998 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "c5fcabee-caba-4e08-94cb-5c9cfffe31b1"))
+	(symbol
+		(lib_id "LiIon-Protection-3V:Conn_01x05")
+		(at 238.76 38.1 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c3e6d7e3-189f-4e2e-930d-be09229596fa")
+		(property "Reference" "J1"
+			(at 238.76 28.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "MODULE_IO"
+			(at 238.76 49.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "LiIon-Protection-3V:IO_1x05_P2.54mm"
+			(at 238.76 38.1 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "3874c0e1-efff-4675-9445-6e341be4180f"))
+		(pin "2"
+			(uuid "cc406106-9737-490c-92f2-c81561de515c"))
+		(pin "3"
+			(uuid "7a7a8b58-7b85-4f06-9a2c-d4cdd7a9793b"))
+		(pin "4"
+			(uuid "4da09cc8-06f2-44af-a6df-c32f6ae95cc8"))
+		(pin "5"
+			(uuid "0c19f927-afe2-4646-9e6d-e64d8dabb71c"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "J1")
+					(unit 1)))))
+	(global_label "BIN"
+		(shape input)
+		(at 233.67999999999998 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "455447b5-935b-40c3-b667-65fc9150feeb"))
+	(global_label "GND"
+		(shape input)
+		(at 233.67999999999998 68.58000000000001 180)
+		(effects
+			(font
+				(size 1.27 1.27))
+			(justify right bottom))
+		(uuid "72e92d41-d617-47ce-bea5-7916b1fb091f"))
+	(symbol
+		(lib_id "LiIon-Protection-3V:Conn_01x02")
+		(at 238.76 66.04 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bf5f1186-c8ea-40ca-a329-38d83724f213")
+		(property "Reference" "J2"
+			(at 238.76 56.040000000000006 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Value" "REMOTE_START"
+			(at 238.76 77.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))))
+		(property "Footprint" "LiIon-Protection-3V:START_1x02_P2.54mm"
+			(at 238.76 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27))
+				(hide yes)))
+		(pin "1"
+			(uuid "d23e532c-e053-4a60-af6e-d2cc6011766e"))
+		(pin "2"
+			(uuid "53524912-bc00-488d-bfeb-93a35ab162d3"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "J2")
+					(unit 1)))))
+	(global_label "CTRL_VDD"
+		(shape input)
+		(at 90.17 60.96 180)
+		(effects
+			(font
+				(size 1.0 1.0))
+			(justify right bottom))
+		(uuid "9e109ea0-523d-4271-8c37-b39b1d7bd96b"))
+	(global_label "CT"
+		(shape input)
+		(at 152.4 58.42 0)
+		(effects
+			(font
+				(size 1.0 1.0))
+			(justify left bottom))
+		(uuid "f28739d6-ded2-4de8-a3ae-3d50c0d4edc2"))
+	(global_label "LOAD_GATE"
+		(shape input)
+		(at 168.91 26.67 180)
+		(effects
+			(font
+				(size 1.0 1.0))
+			(justify right bottom))
+		(uuid "7bba6404-f27e-45c9-8bd4-a61b12d0b120"))
+	(symbol
+		(lib_id "LiIon-Protection-3V:PWR_FLAG")
+		(at 215.9 91.44 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "079162ed-f01a-4bc8-8030-73c94029891b")
+		(property "Reference" "#FLG0101"
+			(at 215.9 93.44 0)
+			(effects
+				(font
+					(size 1.0 1.0))
+				(hide yes)))
+		(property "Value" "PWR_FLAG"
+			(at 215.9 88.44 0)
+			(effects
+				(font
+					(size 1.0 1.0))
+				(hide yes)))
+		(pin "1"
+			(uuid "7860fd20-f386-4869-944c-7b62cc8b0864"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "#FLG0101")
+					(unit 1)))))
+	(global_label "VCC"
+		(shape input)
+		(at 215.9 91.44 0)
+		(effects
+			(font
+				(size 1.0 1.0))
+			(justify left bottom))
+		(uuid "22315221-5093-4638-ac0f-5607005f5b87"))
+	(symbol
+		(lib_id "LiIon-Protection-3V:PWR_FLAG")
+		(at 228.6 91.44 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "56248fd3-5417-49ed-bca0-e741dc6f01c2")
+		(property "Reference" "#FLG0102"
+			(at 228.6 93.44 0)
+			(effects
+				(font
+					(size 1.0 1.0))
+				(hide yes)))
+		(property "Value" "PWR_FLAG"
+			(at 228.6 88.44 0)
+			(effects
+				(font
+					(size 1.0 1.0))
+				(hide yes)))
+		(pin "1"
+			(uuid "35bdf703-f918-4e57-9167-09fa5fe3f016"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "#FLG0102")
+					(unit 1)))))
+	(global_label "GND"
+		(shape input)
+		(at 228.6 91.44 0)
+		(effects
+			(font
+				(size 1.0 1.0))
+			(justify left bottom))
+		(uuid "1c0eb162-9d6f-427a-9bc9-019e20cc77fc"))
+	(symbol
+		(lib_id "LiIon-Protection-3V:PWR_FLAG")
+		(at 241.3 91.44 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(uuid "4125c28d-13c3-4a8e-a043-9b21e62429b0")
+		(property "Reference" "#FLG0103"
+			(at 241.3 93.44 0)
+			(effects
+				(font
+					(size 1.0 1.0))
+				(hide yes)))
+		(property "Value" "PWR_FLAG"
+			(at 241.3 88.44 0)
+			(effects
+				(font
+					(size 1.0 1.0))
+				(hide yes)))
+		(pin "1"
+			(uuid "2484bac0-bd0e-4ada-bccc-b69e0b735527"))
+		(instances
+			(project "LiIon-Protection-3V"
+				(path "/d54ef395-a6ab-47dc-b191-088a0745e48d"
+					(reference "#FLG0103")
+					(unit 1)))))
+	(global_label "CTRL_VDD"
+		(shape input)
+		(at 241.3 91.44 0)
+		(effects
+			(font
+				(size 1.0 1.0))
+			(justify left bottom))
+		(uuid "c4ef2b1a-17c6-4429-a014-d03d8d105d8d")))

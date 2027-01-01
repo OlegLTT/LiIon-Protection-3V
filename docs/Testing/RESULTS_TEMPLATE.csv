@@ -1,0 +1,1 @@
+test_id,board_id,source_commit,bom_variant,detector_mpn,converter_mpn,ambient_C,supply_V,load_A,conditions,acceptance_criterion,measured_value,unit,uncertainty,instrument,raw_evidence_path,result,operator,date

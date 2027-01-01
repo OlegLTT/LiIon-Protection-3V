@@ -1,0 +1,45 @@
+{
+  "footprints": 14,
+  "tracks": 92,
+  "vias": 5,
+  "track_length_mm": 166.2129530192638,
+  "widths_per_net_mm": {
+    "VCC": [
+      1.0
+    ],
+    "VOUT": [
+      1.0
+    ],
+    "GND": [
+      0.25,
+      1.0
+    ],
+    "CTRL_VDD": [
+      0.25
+    ],
+    "EN": [
+      0.25
+    ],
+    "CT": [
+      0.25
+    ],
+    "BIN": [
+      0.25
+    ],
+    "LOAD_GATE": [
+      0.25
+    ]
+  },
+  "qr_modules": 41,
+  "qr_module_mm": 0.25,
+  "qr_overall_mm": 10.25,
+  "ground_zones": 2,
+  "hardware_tested": false,
+  "ground_power_link": {
+    "from": "J1.3",
+    "to": "J1.4",
+    "width_mm": 1.0,
+    "length_mm": 2.54,
+    "layer": "F.Cu"
+  }
+}

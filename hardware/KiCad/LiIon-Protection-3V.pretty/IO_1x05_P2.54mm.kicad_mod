@@ -1,0 +1,38 @@
+(footprint "IO_1x05_P2.54mm"
+	(version 20241229)
+	(generator pcbnew)
+	(layer "F.Cu")
+	(attr through_hole)
+	(pad "1" thru_hole circle
+		(at 0.0 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "F.Mask" "B.Mask"))
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "F.Mask" "B.Mask"))
+	(pad "3" thru_hole circle
+		(at 5.08 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "F.Mask" "B.Mask"))
+	(pad "4" thru_hole circle
+		(at 7.62 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "F.Mask" "B.Mask"))
+	(pad "5" thru_hole circle
+		(at 10.16 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "F.Mask" "B.Mask"))
+	(fp_rect
+		(start -1.15 -1.15)
+		(end 11.31 1.15)
+		(stroke
+			(width .05)
+			(type default))
+		(fill none)
+		(layer "F.CrtYd")))
