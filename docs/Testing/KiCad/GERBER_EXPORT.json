@@ -1,5 +1,5 @@
 {
-  "status": "Experimental prototype fabrication export; hardware untested",
+  "status": "Экспериментальные файлы для изготовления опытной платы; аппаратные испытания не выполнены",
   "source": "hardware/KiCad/LiIon-Protection-3V.kicad_pcb",
   "source_sha256": "f52e44a1f959b8e7291c824b981a41349500968fa2c373c14808695257541764",
   "tool": "KiCad 10.0.9",
@@ -11,7 +11,7 @@
   ],
   "outline_closed": true,
   "outline_matches_native_board": true,
-  "coordinate_system": "absolute millimetres; Gerber 4.6; common origin; no additional mirroring",
+  "coordinate_system": "Абсолютные координаты в миллиметрах; Gerber 4.6; общее начало; без дополнительного зеркалирования",
   "gerber_layers": 7,
   "copper_layers": 2,
   "plated_holes": 12,
@@ -40,8 +40,8 @@
     "LiIon-Protection-3V-PTH.drl": "709231200e1a434414127aff755935460655204b23936144f52cb59442ef5bf3"
   },
   "omitted_auxiliary_files": {
-    "LiIon-Protection-3V-NPTH.drl": "Zero holes; empty file omitted from order ZIP",
-    "LiIon-Protection-3V-job.gbrjob": "Optional native job retained beside raw files; its size includes the 0.05 mm outline stroke and finish is unspecified"
+    "LiIon-Protection-3V-NPTH.drl": "Отверстий нет; пустой файл исключён из архива для заказа",
+    "LiIon-Protection-3V-job.gbrjob": "Необязательное задание сохранено рядом со слоями; размер включает линию контура 0,05 мм, финиш не задан"
   },
   "stencil_or_assembly_files_in_archive": false,
   "hardware_tested": false,

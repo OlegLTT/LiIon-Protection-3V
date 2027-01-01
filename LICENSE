@@ -1,14 +1,13 @@
-LICENSING DECISION PENDING / ЛИЦЕНЗИЯ НЕ СОГЛАСОВАНА
+ЛИЦЕНЗИЯ ПРОЕКТА НЕ СОГЛАСОВАНА
 
-The owner has deferred selection of the project licence. CERN-OHL-P-2.0
-is proposed only and has not been adopted. Publishing these files does
-not grant rights under that proposed licence. Do not describe this
-project as licensed open hardware until the owner records a decision.
+Владелец пока не утвердил лицензию проекта. CERN-OHL-P-2.0 предложена,
+но не введена в действие. Публикация файлов не является принятием этой
+лицензии и не предоставляет права на её условиях. До решения владельца
+нельзя обозначать проект как открытое аппаратное обеспечение с утверждённой лицензией.
 
-KiCad library materials retain their own applicable terms; see
-hardware/KiCad/LIBRARY_NOTICES.md and LICENSE_KICAD_LIBRARIES.md.
-Manufacturer/library material and artwork retain their respective rights.
+Библиотечные материалы KiCad сохраняют свои применимые условия:
+hardware/KiCad/LIBRARY_NOTICES.md
+hardware/KiCad/LICENSE_KICAD_LIBRARIES.md
 
-Владелец пока не утвердил лицензию проекта. Предложенная CERN-OHL-P-2.0
-не введена в действие. Публикация файлов не является её принятием.
-Библиотечные материалы KiCad и материалы третьих лиц сохраняют свои условия.
+Права на материалы производителей, библиотечные элементы и графику
+сохраняются за соответствующими правообладателями.

@@ -1,3 +1,14 @@
+# Условия использования библиотек KiCad
+
+Библиотечные элементы KiCad распространяются по CC BY-SA 4.0 с отдельным
+исключением для электронных проектов. Авторы — сообщество и участники библиотек KiCad.
+Это условия библиотечных материалов, а не утверждённая лицензия модуля владельца.
+
+Оригинальный текст поставщика сохранён ниже без изменения условий.
+
+<details>
+<summary>Оригинал условий KiCad на английском языке</summary>
+
 ### KiCad Libraries License
 
 Source: [KiCad libraries](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/master/LICENSE.md). Attribution: the KiCad library community and contributors.
@@ -23,3 +34,5 @@ However, if you wish to redistribute the KiCad libraries, or parts thereof (incl
 The KiCad libraries are provided in the hope that they will be useful, but are provided without warranty of any kind, express or implied.
 
 The KiCad libraries are compiled by the KiCad community - if you find an error in the library data, please help the community and contribute a fix!
+
+</details>

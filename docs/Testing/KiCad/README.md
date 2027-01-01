@@ -1,27 +1,29 @@
-# CAD verification / Проверки CAD
+# Проверки проекта CAD
 
-**Rev. 1.0 · Experimental · Hardware untested**
+**Ревизия 1.0 · Экспериментальный проект (Experimental) · Аппаратные испытания не выполнены**
 
-| Check / Проверка | Result / Результат | Evidence / Файл |
+| Проверка | Результат | Подтверждение |
 | --- | --- | --- |
-| Schematic ERC | 0 enabled-rule findings | [ERC.json](ERC.json) |
-| PCB DRC | 0 enabled-rule findings | [DRC.json](DRC.json) |
-| Unconnected items / Неразведённые соединения | 0 | [DRC.json](DRC.json) |
-| Schematic/PCB parity | 0 issues | [DRC.json](DRC.json) |
-| Gerber/Excellon | Closed 24 × 14.5 mm outline and 12 PTH drills match native PCB | [GERBER_EXPORT.json](GERBER_EXPORT.json) |
-| Hardware / Измерения | Not performed / Не выполнялись | [Test plan](../TEST_PLAN.md) |
+| ERC схемы | 0 замечаний по активным правилам | [ERC.json](ERC.json) |
+| DRC платы | 0 замечаний по активным правилам | [DRC.json](DRC.json) |
+| Неразведённые соединения | 0 | [DRC.json](DRC.json) |
+| Соответствие схемы и платы | 0 расхождений | [DRC.json](DRC.json) |
+| Gerber/Excellon | Замкнутый контур 24 × 14,5 мм и 12 металлизированных отверстий совпадают с платой | [GERBER_EXPORT.json](GERBER_EXPORT.json) |
+| Аппаратные измерения | Не выполнялись | [Программа испытаний](../TEST_PLAN.md) |
 
-The reports list the ignored/default-disabled checks. Zero findings do not establish
-electrical performance, rated current, or manufacturing qualification.
-No per-item DRC or ERC exclusions were added during preparation.
+Отчёты перечисляют игнорируемые штатными настройками проверки. Результаты CAD
+не являются аппаратными испытаниями и не подтверждают допустимый ток или готовность
+к серийному изготовлению. Индивидуальные исключения для ошибок при подготовке не добавлялись.
 
-Отчёты перечисляют игнорируемые штатными настройками проверки. Результаты CAD не являются
-аппаратными испытаниями. Ток OFF, фактический порог, переходные процессы и нагрев не измерены.
+Ток OFF, фактический порог, переходные процессы и нагрев не измерены.
+Служебные ключи и исходные сообщения в машинных отчётах KiCad сохранены в формате программы.
+
+Повторить проверки из корня репозитория:
 
 ```text
 kicad-cli sch erc --format json -o docs/Testing/KiCad/ERC.json hardware/KiCad/LiIon-Protection-3V.kicad_sch
 kicad-cli pcb drc --format json --schematic-parity -o docs/Testing/KiCad/DRC.json hardware/KiCad/LiIon-Protection-3V.kicad_pcb
 ```
 
-Run the [hardware test plan](../TEST_PLAN.md) on the final assembled configuration.
-The [results CSV](../RESULTS_TEMPLATE.csv) contains no measurements.
+После сборки выполнить [программу испытаний](../TEST_PLAN.md).
+[Таблица результатов](../RESULTS_TEMPLATE.csv) не содержит измерений.

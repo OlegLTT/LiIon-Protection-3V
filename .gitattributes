@@ -1,4 +1,4 @@
-# Preserve native CAD and CAM bytes, including recorded source hashes.
+# Сохранять исходные байты CAD и производственных файлов, включая записанные хеши.
 * -text
 *.png binary
 *.pdf binary

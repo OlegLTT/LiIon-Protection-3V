@@ -1,13 +1,12 @@
-# Changelog / История изменений
+# История изменений
 
-## Rev. 1.0 — Experimental
+## Ревизия 1.0 — экспериментальный проект (Experimental)
 
-- Initial publication of the current KiCad 10 schematic, 24 × 14.5 mm PCB and local libraries.
-- Retained the current hanxia 4 × 3 mm START switch and transistor power-hold circuit.
-- Routed VCC/VOUT and the J1.3–J1.4 GND return link at 1 mm; added both ground fills.
-- Added bottom-side module/revision text, contact names, owner logo and repository QR.
-- Included matching Gerber/Excellon files, RU/EN documentation, a draft BOM and CAD reports.
-- Hardware is untested. Value/MPN conflicts in C1/C2/R3/R4 remain unresolved.
-- Project licence selection is deferred; CERN-OHL-P-2.0 has not been adopted.
-
-Опубликована текущая реализация KiCad как первая ревизия. Аппаратных измерений нет.
+- Опубликованы текущая схема KiCad 10, плата 24 × 14,5 мм и локальные библиотеки.
+- Сохранены кнопка hanxia 4 × 3 мм и транзисторная схема самоподхвата.
+- Дорожки VCC/VOUT и соединение GND между J1.3 и J1.4 имеют ширину 1 мм; добавлены заливки GND с двух сторон.
+- На обратной стороне размещены название модуля, ревизия, контакты, логотип владельца и QR репозитория.
+- Добавлены соответствующие плате Gerber/Excellon, описание, черновая ведомость компонентов и отчёты CAD.
+- Оформление репозитория, документация, таблицы и пояснения в рамке схемы переведены на русский язык.
+- Аппаратные испытания не выполнены. Расхождения номиналов и артикулов C1/C2/R3/R4 не устранены.
+- Лицензия пока не утверждена. CERN-OHL-P-2.0 остаётся предложением.

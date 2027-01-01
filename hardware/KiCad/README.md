@@ -1,19 +1,20 @@
-# KiCad project / Проект KiCad
+# Проект KiCad
 
-Open [LiIon-Protection-3V.kicad_pro](LiIon-Protection-3V.kicad_pro) in KiCad 10.
-The schematic, PCB, local symbol library, footprint library and library tables are included.
-The native CAD files are preserved byte for byte.
+Открывать [LiIon-Protection-3V.kicad_pro](LiIon-Protection-3V.kicad_pro) в KiCad 10.
+Включены схема, плата, локальные библиотеки символов и посадочных мест, а также таблицы библиотек.
 
-Открывать проект KiCad 10 по ссылке выше. Включены схема, плата и локальные библиотеки.
-Размер платы — 24 × 14,5 мм. Текущая кнопка hanxia 4 × 3 мм сохранена.
+Размер платы — 24 × 14,5 мм. Сохранена текущая кнопка hanxia 4 × 3 мм.
+Дорожки VCC/VOUT и прямое соединение GND между J1.3 и J1.4 имеют ширину 1 мм;
+остальные дорожки — 0,25 мм. На плате два слоя меди, две заливки GND и пять переходных отверстий.
+Эти размеры CAD не устанавливают допустимый ток нагрузки.
 
-VCC/VOUT tracks and the direct J1.3–J1.4 GND link are 1 mm wide; other tracks are 0.25 mm.
-The board has two copper layers, two filled GND zones and five vias.
-These CAD dimensions do not establish a load-current rating.
+Для схемы включена русская рамка `worksheet_ru.kicad_wks`. Электрические соединения,
+номиналы, обозначения выводов и данные компонентов сохранены.
 
-Exact START 3D geometry is unavailable; its footprint contains an optional missing
-EasyEDA STEP reference. Other displayed component models are generic KiCad package models.
-3D renders do not verify vendor body dimensions or mechanical assembly clearance.
+Точная 3D-модель START отсутствует: в посадочном месте сохранена необязательная
+ссылка на недоступный STEP-файл EasyEDA. Остальные отображаемые модели корпусов —
+типовые модели KiCad. Рендеры не подтверждают размеры корпусов выбранных производителей
+и механические зазоры собранной платы.
 
-Read the [main description](../../README.md), [Russian version](../../README_RU.md),
-[Gerber instructions](../Gerber/README.md) and [library notices](LIBRARY_NOTICES.md).
+См. [описание проекта](../../README.md), [инструкцию по Gerber](../Gerber/README.md)
+и [сведения о библиотеках](LIBRARY_NOTICES.md).

@@ -1,13 +1,13 @@
-reference,quantity,displayed_value,manufacturer,mpn,footprint,supplier_part,status,notes
-C1,1,100nF,SAMSUNG(三星),CL21A226MQQNNNE,LiIon-Protection-3V:C_0805_2012Metric,,METADATA_CONFLICT,MPN denotes 22uF; displayed value is 100nF
-C2,1,100nF,SAMSUNG(三星),CL21A226MQQNNNE,LiIon-Protection-3V:C_0805_2012Metric,,METADATA_CONFLICT,MPN denotes 22uF; displayed value is 100nF
-Q1,1,AO3401A,YONGYUTAI(永裕泰),AO3401A,LiIon-Protection-3V:SOT-23,C49396278,DRAFT_UNVERIFIED,
-Q2,1,2N7002K,ORIENTAL SEMI(东微),2N7002K,LiIon-Protection-3V:SOT-23,C54785546,DRAFT_UNVERIFIED,
-Q3,1,AO3401A,YONGYUTAI(永裕泰),AO3401A,LiIon-Protection-3V:SOT-23,C49396278,DRAFT_UNVERIFIED,
-Q4,1,2N7002K,ORIENTAL SEMI(东微),2N7002K,LiIon-Protection-3V:SOT-23,C54785546,DRAFT_UNVERIFIED,
-R1,1,220K,RESI(开步睿思),PTFR0805B220KN9,LiIon-Protection-3V:R_0805_2012Metric,C351594,DRAFT_UNVERIFIED,
-R2,1,220K,RESI(开步睿思),PTFR0805B220KN9,LiIon-Protection-3V:R_0805_2012Metric,C351594,DRAFT_UNVERIFIED,
-R3,1,100K,RESI(开步睿思),PTFR0805B220KN9,LiIon-Protection-3V:R_0805_2012Metric,C351594,METADATA_CONFLICT,MPN denotes 220k; displayed value differs
-R4,1,1M,RESI(开步睿思),PTFR0805B220KN9,LiIon-Protection-3V:R_0805_2012Metric,C351594,METADATA_CONFLICT,MPN denotes 220k; displayed value differs
-SW1,1,HX 3x4x2-2P-1.6N TACTILE SWITCH,hanxia(韩下),HX 3x4x2-2P-1.6N TACTILE SWITCH,LiIon-Protection-3V:START_4x3_native,C49234124,DRAFT_UNVERIFIED,
-U1,1,TPS3840PL30DBVR,TI(德州仪器),TPS3840PL30DBVR,LiIon-Protection-3V:SOT-23-5,C2066767,DRAFT_UNVERIFIED,
+Позиция,Количество,Номинал на схеме,Производитель,Артикул производителя,Посадочное место KiCad,Артикул поставщика,Состояние,Примечание
+C1,1,100nF,SAMSUNG(三星),CL21A226MQQNNNE,LiIon-Protection-3V:C_0805_2012Metric,,Расхождение номинала и артикула,Артикул соответствует 22 мкФ; на схеме указано 100 нФ
+C2,1,100nF,SAMSUNG(三星),CL21A226MQQNNNE,LiIon-Protection-3V:C_0805_2012Metric,,Расхождение номинала и артикула,Артикул соответствует 22 мкФ; на схеме указано 100 нФ
+Q1,1,AO3401A,YONGYUTAI(永裕泰),AO3401A,LiIon-Protection-3V:SOT-23,C49396278,Не проверено,
+Q2,1,2N7002K,ORIENTAL SEMI(东微),2N7002K,LiIon-Protection-3V:SOT-23,C54785546,Не проверено,
+Q3,1,AO3401A,YONGYUTAI(永裕泰),AO3401A,LiIon-Protection-3V:SOT-23,C49396278,Не проверено,
+Q4,1,2N7002K,ORIENTAL SEMI(东微),2N7002K,LiIon-Protection-3V:SOT-23,C54785546,Не проверено,
+R1,1,220K,RESI(开步睿思),PTFR0805B220KN9,LiIon-Protection-3V:R_0805_2012Metric,C351594,Не проверено,
+R2,1,220K,RESI(开步睿思),PTFR0805B220KN9,LiIon-Protection-3V:R_0805_2012Metric,C351594,Не проверено,
+R3,1,100K,RESI(开步睿思),PTFR0805B220KN9,LiIon-Protection-3V:R_0805_2012Metric,C351594,Расхождение номинала и артикула,Артикул соответствует 220 кОм; на схеме указано 100 кОм
+R4,1,1M,RESI(开步睿思),PTFR0805B220KN9,LiIon-Protection-3V:R_0805_2012Metric,C351594,Расхождение номинала и артикула,Артикул соответствует 220 кОм; на схеме указано 1 МОм
+SW1,1,HX 3x4x2-2P-1.6N TACTILE SWITCH,hanxia(韩下),HX 3x4x2-2P-1.6N TACTILE SWITCH,LiIon-Protection-3V:START_4x3_native,C49234124,Не проверено,
+U1,1,TPS3840PL30DBVR,TI(德州仪器),TPS3840PL30DBVR,LiIon-Protection-3V:SOT-23-5,C2066767,Не проверено,

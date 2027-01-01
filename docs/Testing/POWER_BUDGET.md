@@ -1,47 +1,65 @@
-# Power and timing / Потребление и время
+# Расчёт потребления и временных параметров
 
-**Calculated estimates for displayed CAD values; not measurements. / Расчёт по подписанным номиналам, не измерения.**
+**Расчётные оценки по подписанным номиналам CAD. Это не измерения.**
 
-## ON state / Включённое состояние
+## Включённое состояние
 
-Assumptions: R1 = R2 = 220 kΩ, R3 = 100 kΩ, R4 = 1 MΩ; control rail and EN approximately equal the battery voltage; small switch drops; typical powered-detector contribution 0.3 µA. C1/C2 and R3/R4 have unresolved MPN conflicts. Converter, load, leakage, tolerances and transient current are excluded.
+Допущения: R1 = R2 = 220 кОм, R3 = 100 кОм, R4 = 1 МОм; питание детектора и EN
+приблизительно равны напряжению аккумулятора; падения на ключах малы; типовой вклад
+питающегося детектора принят 0,3 мкА. У C1/C2 и R3/R4 есть конфликты артикулов.
+Токи нагрузки и преобразователя, утечки, допуски и переходные процессы не учитываются.
 
 ```text
-I_R1 ≈ V/220 kΩ       I_R2 ≈ V/220 kΩ
-I_R3 ≈ V/100 kΩ       I_R4 ≈ V/1 MΩ
-I_ON,module ≈ V × (2/220 kΩ + 1/100 kΩ + 1/1 MΩ) + 0.3 µA
+I_R1 ≈ V/220 кОм       I_R2 ≈ V/220 кОм
+I_R3 ≈ V/100 кОм       I_R4 ≈ V/1 МОм
+I_ON,module ≈ V × (2/220 кОм + 1/100 кОм + 1/1 МОм) + 0,3 мкА
 ```
 
-| Supply / Питание | R1 + R2 | R3 | R4 | U1 assumed / Принято | Sum / Сумма |
+| Питание | R1 + R2 | R3 | R4 | Принятый ток U1 | Сумма |
 | --- | --- | --- | --- | --- | --- |
-| 4.2 V | 38.18 µA | 42.00 µA | 4.20 µA | 0.30 µA | **84.68 µA** |
-| 3.0 V | 27.27 µA | 30.00 µA | 3.00 µA | 0.30 µA | **60.57 µA** |
+| 4,2 В | 38,18 мкА | 42,00 мкА | 4,20 мкА | 0,30 мкА | **84,68 мкА** |
+| 3,0 В | 27,27 мкА | 30,00 мкА | 3,00 мкА | 0,30 мкА | **60,57 мкА** |
 
-At 3.0 V this is an algebraic comparison for an assumed ON state, not a guarantee the detector/latch remains on at that voltage. Values include each branch once. The result is not a fitted-board specification until nominal values and part metadata agree.
+При 3,0 В показан условный включённый режим, а не гарантия удержания защёлки.
+Каждая ветвь учтена один раз. До согласования номиналов и артикулов это не
+характеристика собранной платы. При монтаже по конфликтующим артикулам токи и задержки будут другими.
 
-При 3,0 В таблица показывает условный ON, а не гарантию сохранения включения. Расчёт не включает нагрузку, преобразователь и переходные процессы. При заказе деталей по текущим ошибочным артикулам ток и задержки будут другими.
+## Выключенное состояние
 
-## OFF state / Выключенное состояние
+После закрытия Q1/Q3 установившееся напряжение на R1/R2 близко к нулю, питание
+ветви R3 спадает. Формулу включённого режима нельзя применять для OFF. Остаточный ток
+зависит от утечек транзисторов, конденсаторов и платы, температуры, загрязнений и внешнего
+питания EN/VOUT. Он не измерен и численно не ограничен. Преобразователь на VIN добавляет свой ток shutdown.
 
-When Q1/Q3 are off, R1/R2 have nearly zero steady voltage across them, and R3's rail collapses. The ON formula must not be reused for OFF. Residual current depends on MOSFET/capacitor/board leakage, temperature, contamination and external EN/VOUT paths. It has not been measured or bounded numerically. A converter connected to raw VIN adds its own shutdown current.
-
-Ток покоя питающегося U1 не равен остатку потребления самообесточенной платы. Заявления «ноль», «300 нА OFF» или конкретный срок хранения не подтверждены. Измерять ток после установления режима и отдельно при срабатывании; учитывать падение напряжения на амперметре.
+Ток покоя питающегося U1 не равен остаточному потреблению самообесточенной платы.
+Заявления «ноль», «300 нА OFF» или конкретный срок хранения не подтверждены.
+Ток измеряется после установления режима и отдельно при срабатывании; учитывается падение на амперметре.
 
 ```text
-Q_loss [mAh/day] = I [µA] × 24 / 1000
-P_Q3 = I_load² × R_DS(on)(actual VGS, temperature)
-ΔV_path = I_load × R_path
-I_inrush ≈ C_input × dVOUT/dt
+Потеря заряда [мА·ч/сутки] = ток [мкА] × 24 / 1000
+P_Q3 = I_нагрузки² × R_DS(on)(фактические VGS и температура)
+ΔV_цепи = I_нагрузки × R_цепи
+I_пуска ≈ C_входа × dVOUT/dt
 ```
 
-These equations are methods, not a battery-life or load-current claim. Use actual usable capacity, cell self-discharge, temperature, duty cycle and measured system current.
+Это методы расчёта, а не заявленный ресурс аккумулятора или допустимый ток.
+Нужны реальная используемая ёмкость, саморазряд, температура, режим работы и измеренный ток системы.
 
-## Threshold and timing / Порог и время
+## Порог и время
 
-For a 3.0 V nominal threshold with ±1.5% detector tolerance, the arithmetic range is **2.955–3.045 V at U1 VDD**, not a measured cutoff at battery terminals. The nominal hysteresis is 100 mV; restart is not guaranteed at exactly 3.0 V. See [TI electrical limits](https://www.ti.com/lit/ds/symlink/tps3840.pdf).
+Для номинального порога 3,0 В и допуска детектора ±1,5 % арифметический диапазон —
+**2,955–3,045 В на VDD U1**, а не измеренный порог на клеммах аккумулятора.
+Номинальный гистерезис — 100 мВ; пуск ровно при 3,0 В не гарантирован.
+Источник: [электрические параметры TI TPS3840](https://www.ti.com/lit/ds/symlink/tps3840.pdf).
 
-TI Equation 4 gives `tD [s] = 618937 × C_CT [F] + 50 µs`. With the displayed C1 = 100 nF, the typical calculated delay is about **61.94 ms**, plus startup behaviour. It is not a guaranteed minimum START press duration: capacitor tolerance, timing limits, voltage ramp, rail charging and bounce must be considered and tested. The conflicting 22 µF MPN exceeds the datasheet's stated external-CT range up to 10 µF; do not extrapolate a guaranteed delay for it. Source: [TI §7.3.2](https://www.ti.com/lit/ds/symlink/tps3840.pdf).
+Уравнение 4 TI: `tD [с] = 618937 × C_CT [Ф] + 50 мкс`. Для подписанного C1 = 100 нФ
+типовая расчётная задержка — **61,94 мс**, без учёта остального поведения при старте.
+Это не гарантированная минимальная длительность START: важны допуск ёмкости, временные пределы,
+фронт питания, зарядка и дребезг. Конфликтующий артикул 22 мкФ превышает указанную в документации
+область внешнего CT до 10 мкФ; гарантированную задержку по нему не экстраполировать.
+Источник: [TI, раздел 7.3.2](https://www.ti.com/lit/ds/symlink/tps3840.pdf).
 
-For displayed R3 = 100 kΩ and C2 = 100 nF, ideal isolated RC discharge gives **τ = 10 ms**. Actual shutdown also includes U1 current, other paths and switching, so this is not an output-off timing prediction.
-
-Расчёт задержки относится к C1 = 100 нФ и типовой модели; не задаёт гарантированную длительность нажатия. Постоянная R3·C2 относится только к идеальной разрядке питания детектора. Время снятия VOUT определяется также затворной цепью, нагрузкой и её ёмкостью. Все фактические токи, времена и пороги остаются для [испытаний](TEST_PLAN.md).
+Для R3 = 100 кОм и C2 = 100 нФ идеальная изолированная RC-разрядка даёт **τ = 10 мс**.
+Реальное выключение включает ток U1, другие цепи и переключение. Это не прогноз времени спада VOUT:
+оно зависит также от затвора, нагрузки и её ёмкости. Фактические токи, времена и пороги
+определяются при [испытаниях](TEST_PLAN.md).

@@ -1,145 +1,147 @@
 # LiIon-Protection-3V
 
-[Русская версия](README_RU.md)
+**Ревизия 1.0 · Экспериментальный проект (Experimental) · Аппаратные испытания не выполнены · Лицензия не согласована**
 
-**Rev. 1.0 · Experimental · Hardware untested · Licence pending**
+Компактный модуль отключения нагрузки при переразряде одной ячейки Li-ion или Li-Po.
+Ручной запуск кнопкой START. Транзисторная защёлка с самоподхватом должна отключать
+нагрузку и питание собственного детектора после срабатывания. Предусмотрены EN,
+силовой VOUT и подключение внешней кнопки. Микросхема 74HC00 не используется.
 
-A compact, manually started overdischarge disconnect for one Li-ion or Li-Po cell.
-A transistor power-hold circuit is intended to disconnect the load and remove power
-from its own voltage supervisor after an undervoltage event. It provides EN, switched
-VOUT and a connection for a remote START button. No 74HC00 is used.
+**Модуль защищает от переразряда и не заменяет полноценную BMS или зарядное устройство.**
+Защита от перезаряда, перегрузки, короткого замыкания, переполюсовки и перегрева
+не установлена как функция проекта. Допустимый ток нагрузки и ток OFF не измерены.
 
-**This module protects against overdischarge and does not replace a complete BMS or charger.**
-Overcharge, overcurrent, short-circuit, reverse-polarity and temperature protection are
-not established features. No rated load current or measured OFF current is claimed.
+## Файлы проекта
 
-## Files
+- [Проект KiCad 10](hardware/KiCad/LiIon-Protection-3V.kicad_pro) и [локальные библиотеки](hardware/KiCad/README.md)
+- [архив Gerber текущей платы 24 мм](hardware/Gerber/LiIon-Protection-3V_Rev1.0_24x14.5mm_Experimental_Gerber.zip) и [инструкция для заказа](hardware/Gerber/README.md)
+- [Принципиальная схема PDF](docs/Schematic/LiIon-Protection-3V_KiCad.pdf)
+- [Черновая BOM](hardware/BOM/BOM_Rev1.0_DRAFT.csv), [проверки CAD](docs/Testing/KiCad/README.md), [программа испытаний](docs/Testing/TEST_PLAN.md)
+- [QR SVG](assets/qrcode/repository.svg) / [PNG](assets/qrcode/repository.png), [контрольные суммы](SHA256SUMS.txt)
 
-- [KiCad 10 project](hardware/KiCad/LiIon-Protection-3V.kicad_pro) and [local libraries](hardware/KiCad/README.md)
-- [Gerber ZIP for the current 24 mm board](hardware/Gerber/LiIon-Protection-3V_Rev1.0_24x14.5mm_Experimental_Gerber.zip) and [fabrication instructions](hardware/Gerber/README.md)
-- [Schematic PDF](docs/Schematic/LiIon-Protection-3V_KiCad.pdf)
-- [Draft BOM](hardware/BOM/BOM_Rev1.0_DRAFT.csv), [CAD checks](docs/Testing/KiCad/README.md), [hardware test plan](docs/Testing/TEST_PLAN.md)
-- [QR SVG](assets/qrcode/repository.svg) / [PNG](assets/qrcode/repository.png) and [SHA-256 manifest](SHA256SUMS.txt)
+В репозитории опубликована только текущая реализация KiCad как **Rev. 1.0**.
+Предыдущие схемы, временные файлы и резервные копии исключены.
 
-Only the current KiCad edition is published here. The project is **Rev. 1.0**;
-earlier circuit variants and working/backup files are excluded.
+## Характеристики и замысел
 
-## Specifications and design intent
-
-| Item | Value / status |
+| Параметр | Значение / состояние |
 | --- | --- |
-| Cell | Li-ion / Li-Po 1S |
-| Cutoff | 3.0 V nominal, TPS3840PL30DBVR; battery-terminal cutoff unmeasured |
-| Start | Manual START; intended to require a new press after a trip |
-| Hold / shutdown | Transistor self-hold and supervisor power-down; subject to testing |
-| Outputs | EN control node and switched VOUT |
-| PCB | 24 × 14.5 mm, two copper layers |
-| Contacts | 2.54 mm pitch, 1.0 mm plated drills |
-| START switch | Current hanxia 4 × 3 mm switch retained |
-| Power routing | VCC/VOUT and direct input/output GND link: 1 mm |
-| Environment | KiCad 10, project-local libraries |
+| Аккумулятор | Li-ion / Li-Po 1S |
+| Отключение | Номинально 3,0 В, TPS3840PL30DBVR; порог на клеммах аккумулятора не измерен |
+| Пуск | Ручной START; после срабатывания предусмотрен новый пуск |
+| Самоподхват / выключение | Транзисторная защёлка и обесточивание детектора; требуют испытаний |
+| Выходы | Управляющий EN и коммутируемый VOUT |
+| Плата | 24 × 14,5 мм, два слоя меди |
+| Внешние контакты | Шаг 2,54 мм, металлизированная сверловка 1,0 мм |
+| START | Сохранена текущая кнопка hanxia 4 × 3 мм |
+| Силовые дорожки | VCC/VOUT и перемычка входного/выходного GND — 1 мм |
+| Среда | KiCad 10, локальные библиотеки |
 
-Final enabled-rule ERC/DRC checks report zero findings, zero unconnected items and
-zero schematic/PCB parity issues. The Gerber outline and drill positions/diameters
-match the native PCB. These are CAD checks, **not hardware measurements**.
+Проверки по активным правилам: **0 замечаний ERC/DRC, 0 неразведённых соединений,
+0 расхождений схемы и платы**. Контур и сверловка Gerber совпадают с платой KiCad.
+Это проверки CAD, **не аппаратные измерения**.
 
-## Board and schematic
+## Плата и схема
 
-| Top | Bottom |
+| Верхняя сторона | Нижняя сторона |
 | --- | --- |
-| ![PCB top CAD render](images/KiCad_Top.png) | ![PCB bottom CAD render](images/KiCad_Bottom.png) |
+| ![Верх платы](images/KiCad_Top.png) | ![Низ платы](images/KiCad_Bottom.png) |
 
-CAD renders, not photographs. Bottom markings include contact names, module name,
-Rev. 1.0, the existing owner logo and repository QR. Physical QR readability is untested.
-The exact START 3D model is unavailable; see the [project notes](hardware/KiCad/README.md).
+Это CAD-рендеры, не фотографии. Снизу нанесены контакты, название, Rev. 1.0,
+логотип владельца и QR репозитория. Чтение QR на изготовленной плате не испытано.
+Точная 3D-модель START отсутствует; [подробности проекта](hardware/KiCad/README.md).
 
-![KiCad schematic](images/Schematic.png)
+![Принципиальная схема KiCad](images/Schematic.png)
 
-## Operating principle
+## Принцип работы
 
-START connects BIN to GND, turning on P-MOS Q1 and powering U1. When U1 releases its
-active-low reset, EN goes high. N-MOS Q2 holds BIN low after START is released;
-Q4 pulls down the gate of P-MOS Q3 to supply VOUT.
+START замыкает BIN на GND. Открывается P-MOS Q1 и подаёт питание U1. После снятия
+активного низкого сброса U1 узел EN становится высоким. N-MOS Q2 удерживает BIN
+низким после отпускания кнопки; Q4 открывает P-MOS Q3, подающий питание на VOUT.
 
-At undervoltage U1 pulls EN low. Q2/Q4 turn off; R2/R1 return the P-MOS gates to VCC,
-disconnecting the supervisor branch and VOUT. R3 discharges the supervisor rail and
-R4 pulls EN down as U1 loses power. This is topology analysis, not a measured sequence.
+При снижении напряжения U1 переводит EN в низкий уровень. Q2/Q4 закрываются,
+R2/R1 возвращают затворы P-MOS к VCC, отключая питание детектора и VOUT. R3
+разряжает питание детектора, R4 удерживает EN низким после обесточивания U1.
+Это анализ топологии, не измеренная последовательность переключений.
 
-Holding START can allow restart on voltage recovery. EN driven high externally can
-hold/restart the latch and feed an unpowered U1. Q1/Q3 switch separate branches;
-Q3's body diode permits externally powered VOUT to feed VCC. Reverse isolation is absent.
-The open-drain TPS3840DL30DBVRQ1 alternative requires a separately reviewed pull-up;
-it is not a drop-in replacement in this circuit.
+Удержание START может разрешить повторный пуск при восстановлении напряжения.
+Высокий уровень извне на EN может удержать или запустить защёлку и питать
+обесточенный U1. Q1/Q3 коммутируют разные ветви; внешний VOUT может питать VCC
+через встроенный диод Q3. Блокировки обратного тока нет.
+Альтернативный TPS3840DL30DBVRQ1 с открытым стоком требует отдельной проверки
+подтяжки и не является прямой заменой в текущей схеме.
 
-## Contacts and connection
+## Распиновка и подключение
 
-The main row below is listed left to right **when viewed from the top**.
-VIN on the PCB is VCC in the schematic. **BIN is the START/hold node, not battery input.**
+Основной ряд указан слева направо **при виде сверху**. Надпись VIN соответствует
+VCC в схеме. **BIN — узел кнопки и самоподхвата, не вход аккумулятора.**
 
-| Pin | Signal | Connection |
+| Контакт | Сигнал | Назначение |
 | --- | --- | --- |
-| J1.1 | EN | U1 push-pull output shared with Q2/Q4 gates |
-| J1.2 | VIN / VCC | Battery positive |
-| J1.3, J1.4 | GND | Battery negative and common return |
-| J1.5 | VOUT | Q3-switched positive supply |
-| J2.1, J2.2 | BIN, GND | Remote normally open START button |
+| J1.1 | EN | Двухтактный выход U1, общий с затворами Q2/Q4 |
+| J1.2 | VIN / VCC | Плюс аккумулятора |
+| J1.3, J1.4 | GND | Минус аккумулятора и общий провод |
+| J1.5 | VOUT | Коммутируемое ключом Q3 питание |
+| J2.1, J2.2 | BIN, GND | Внешняя нормально разомкнутая START |
 
-**Converter without EN:** cell + to VIN, cell − to GND, converter input + to VOUT,
-converter return to GND. Check input capacitance, inrush and Q3 temperature.
+**Преобразователь без EN:** плюс аккумулятора → VIN, минус → GND, плюс входа
+преобразователя → VOUT, общий входа → GND. Проверить входную ёмкость, пусковой
+ток и нагрев Q3 до назначения рабочего тока.
 
-**Converter with active-high EN:** its input may be connected to VIN and EN to module
-EN only after checking the exact converter datasheet and all external supply paths.
-It must accept the voltage levels and must not pull EN high or source current into it
-when this module is off. Converter shutdown current remains a battery load.
-Supplying the converter from VOUT is another application option, subject to inrush checks.
+**Преобразователь с активным высоким EN:** питание от VIN и управление от EN
+возможны после проверки документации конкретной модели и всех внешних источников.
+Вход должен принимать уровни модуля и не подтягивать EN вверх / не подавать в
+него ток при выключенном модуле. Ток shutdown преобразователя продолжит
+разряжать аккумулятор. Питание от VOUT — другой вариант после проверки пуска.
 
-## Parts and calculated consumption
+## Компоненты и расчёт потребления
 
-| References | Quantity | Displayed part / value |
+| Позиции | Количество | Компонент / подпись |
 | --- | --- | --- |
 | U1 | 1 | TI TPS3840PL30DBVR |
 | Q1, Q3 | 2 | YONGYUTAI AO3401A |
 | Q2, Q4 | 2 | ORIENTAL SEMI 2N7002K |
-| R1, R2 | 2 | 220 kΩ, 0805 |
-| R3 / R4 | 1 each | 100 kΩ / 1 MΩ, 0805 |
-| C1, C2 | 2 | 100 nF, 0805 |
+| R1, R2 | 2 | 220 кОм, 0805 |
+| R3 / R4 | По 1 | 100 кОм / 1 МОм, 0805 |
+| C1, C2 | 2 | 100 нФ, 0805 |
 | SW1 | 1 | hanxia HX 3x4x2-2P-1.6N |
 
-**Resolve BOM conflicts before buying components:** C1/C2 display 100 nF but reference
-22 µF parts. R3/R4 display 100 kΩ / 1 MΩ but reference 220 kΩ parts.
-Metadata is preserved and flagged in the draft BOM. Exact vendor package/low-voltage
-MOSFET drive qualification remains incomplete.
+**До закупки разрешить конфликты BOM:** C1/C2 подписаны 100 нФ, но имеют артикулы
+на 22 мкФ; R3/R4 подписаны 100 кОм / 1 МОм, но имеют артикулы на 220 кОм.
+Данные сохранены и помечены в черновой BOM. Полная квалификация корпусов и
+управления MOSFET при низком напряжении для выбранных производителей не закрыта.
 
-For the displayed values and small switch/output drops:
+Для подписанных номиналов и малых падений на ключах / выходе:
 
 ```text
-I_ON,module ≈ V × (2/220 kΩ + 1/100 kΩ + 1/1 MΩ) + 0.3 µA
-            ≈ 84.7 µA at 4.2 V; 60.6 µA at 3.0 V
+I_ON,module ≈ V × (2/220 кОм + 1/100 кОм + 1/1 МОм) + 0,3 мкА
+            ≈ 84,7 мкА при 4,2 В; 60,6 мкА при 3,0 В
 ```
 
-This estimate excludes converter/load current, leakage, tolerances and transients.
-It is not a fitted-board specification. OFF current is unknown.
-See the [calculation assumptions](docs/Testing/POWER_BUDGET.md).
+Это расчёт без тока нагрузки/преобразователя, утечек, допусков и переходных
+процессов. Он не является характеристикой собранной платы. Ток OFF неизвестен.
+[Допущения расчёта](docs/Testing/POWER_BUDGET.md).
 
-## Fabrication, assembly and testing
+## Изготовление, монтаж и испытания
 
-1. Review the schematic, actual vendor package drawings and BOM conflicts. Confirm
-   the stackup and printing capability with the manufacturer.
-2. Upload the current Gerber ZIP for an Experimental bare-board prototype. Verify
-   the 24 × 14.5 mm outline, two copper layers and drilling in the manufacturer's preview.
-3. Before assembly resolve part metadata and check polarity, pad numbering and continuity.
-   Matching assembly CPL data has not been issued.
-4. First power up from a current-limited laboratory supply, then test OFF, START,
-   self-hold and cutoff before applying the intended load.
-5. Execute the test plan: trip/restart, held START, inrush, temperature, OFF leakage,
-   EN/VOUT backfeed and the actual printed QR. Record conditions and traces.
+1. Проверить схему, чертежи корпусов и конфликты BOM. Согласовать стек и печать
+   маркировки с изготовителем.
+2. Для опытной голой платы использовать текущий архив Gerber. Проверить в
+   предпросмотре изготовителя контур 24 × 14,5 мм, два слоя меди и сверловку.
+3. До монтажа разрешить артикулы, проверить полярность, нумерацию и прозвонку.
+   Сборочный CPL для этой платы не выпущен.
+4. Первый пуск проводить от лабораторного источника с ограничением тока;
+   проверить OFF, START, самоподхват и отключение до целевой нагрузки.
+5. Выполнить программу испытаний: порог/повторный пуск, удержание START,
+   пусковые токи, нагрев, OFF, обратное питание EN/VOUT и реальный QR.
+   Сохранять условия и осциллограммы.
 
-The [results sheet](docs/Testing/RESULTS_TEMPLATE.csv) is empty. Keep **Experimental**
-until hardware evidence is reviewed. This module has no established load-current,
-thermal, system backfeed or functional-safety qualification.
+[Таблица результатов](docs/Testing/RESULTS_TEMPLATE.csv) пуста. До анализа
+аппаратных результатов сохраняется **Experimental**. Квалификация по току,
+температуре, обратному питанию и функциональной безопасности не выполнена.
 
-## Licence
+## Лицензия
 
-The owner has deferred the project licence decision. CERN-OHL-P-2.0 is proposed only;
-it is **not adopted**. [LICENSE](LICENSE) records this status. KiCad library material
-retains its [separate terms](hardware/KiCad/LIBRARY_NOTICES.md).
+Владелец пока не утвердил лицензию. CERN-OHL-P-2.0 только предложена и **не введена
+в действие**. Статус записан в [LICENSE](LICENSE). Материалы библиотек KiCad
+сохраняют [отдельные условия](hardware/KiCad/LIBRARY_NOTICES.md).

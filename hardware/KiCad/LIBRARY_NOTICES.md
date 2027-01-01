@@ -1,14 +1,23 @@
-# Library provenance / Происхождение библиотек
+# Происхождение и условия использования библиотек
 
-Local copies from the KiCad 10.0.9 installation:
+Из установки KiCad 10.0.9 использованы локальные копии:
 
-- `SOT-23`, `SOT-23-5`: KiCad `Package_TO_SOT_SMD`.
-- `R_0805_2012Metric`, `C_0805_2012Metric`: KiCad `Resistor_SMD` and `Capacitor_SMD`.
-- `Conn_01x05`, `Conn_01x02`: KiCad `Connector_Generic`.
-- `PWR_FLAG`: KiCad `power`.
+- `SOT-23`, `SOT-23-5` — библиотека `Package_TO_SOT_SMD`.
+- `R_0805_2012Metric`, `C_0805_2012Metric` — библиотеки `Resistor_SMD` и `Capacitor_SMD`.
+- `Conn_01x05`, `Conn_01x02` — библиотека `Connector_Generic`.
+- `PWR_FLAG` — библиотека `power`.
 
-Attribution: the KiCad library community and contributors. KiCad libraries use CC BY-SA 4.0 with the KiCad electronic-design exception. The [library licence notice](LICENSE_KICAD_LIBRARIES.md) is included. See the upstream [footprint licence](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/master/LICENSE.md), [symbol licence](https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/master/LICENSE.md) and [CC BY-SA 4.0 legal text](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en). Project-local copies retain the upstream geometry; instance placement, net assignments and display fields are project data.
+Авторы — сообщество и участники библиотек KiCad. Применяется CC BY-SA 4.0 с исключением
+KiCad для электронных проектов. [Исходное уведомление](LICENSE_KICAD_LIBRARIES.md)
+сохранено в репозитории. Официальные условия: [посадочные места](https://gitlab.com/kicad/libraries/kicad-footprints/-/blob/master/LICENSE.md),
+[символы](https://gitlab.com/kicad/libraries/kicad-symbols/-/blob/master/LICENSE.md),
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode.en).
+Геометрия стандартных элементов сохранена; размещение, цепи и отображаемые поля относятся к данным проекта.
 
-The remaining symbols and the `START_4x3_native` footprint came from the owner-provided EasyEDA project. Imported START pads were corrected from through-hole to SMD; its body/land geometry was retained. `IO_1x05_P2.54mm` and `START_1x02_P2.54mm` represent the existing external contacts with new KiCad reference numbering. Rights in owner-provided artwork and manufacturer/library material remain with their respective holders.
+Остальные символы и посадочное место `START_4x3_native` перенесены из исходного проекта владельца.
+При импорте тип площадок START исправлен на SMD, геометрия корпуса и площадок сохранена.
+`IO_1x05_P2.54mm` и `START_1x02_P2.54mm` представляют существующие внешние контакты с нумерацией KiCad.
+Материалы производителей, библиотек и логотип сохраняют права соответствующих владельцев.
 
-Условия библиотек KiCad не означают утверждения лицензии проекта. CERN-OHL-P-2.0 остаётся предложением; лицензия владельца не принята. Перед публичным распространением библиотечного комплекта сохранить применимые тексты лицензий и атрибуцию.
+Условия библиотек KiCad не означают утверждения лицензии аппаратного проекта.
+CERN-OHL-P-2.0 пока не принята владельцем.

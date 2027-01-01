@@ -3704,11 +3704,11 @@
 	(embedded_fonts no)
 	(paper "A4")
 	(title_block
-		(title "LiIon-Protection-3V — Experimental")
+		(title "LiIon-Protection-3V — Экспериментальный проект")
 		(rev "1.0")
 		(company "OlegLTT")
-		(comment 1 "1S Li-ion / Li-Po overdischarge disconnect; not a complete BMS")
-		(comment 2 "Migrated from the current open EasyEDA Pro design; untested hardware"))
+		(comment 1 "Защита Li-ion / Li-Po 1S от переразряда; не полноценная BMS")
+		(comment 2 "Ревизия 1.0; аппаратные испытания не выполнены"))
 	(global_label "EN"
 		(shape input)
 		(at 233.67999999999998 33.02 180)
